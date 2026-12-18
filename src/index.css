@@ -1,13 +1,28 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+.app {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: rgb(242, 242, 131);
+}
+.navigation,
+.typingtest,
+.header,
+.scoreboard {
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(210, 210, 210);
+  align-items: flex-start;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.correct {
+  background-color: rgb(83, 154, 83);
+}
+
+.wrong {
+  background-color: rgb(162, 70, 70);
+}
+
+.results {
+  display: flex;
+  gap: 20px;
 }
